@@ -1,0 +1,2 @@
+{"country": "all", "date": "2019-07-01", "mode": "production", "model_version": "1.0.0", "prediction": 190764.31299311534, "runtime": 0.016, "selected_model": "baseline_rolling_average", "timestamp": "2026-06-28T05:56:56.499567+00:00"}
+{"country": "united_kingdom", "date": "2019-07-01", "mode": "production", "model_version": "1.0.0", "prediction": 171182.37135800344, "runtime": 0.014, "selected_model": "baseline_rolling_average", "timestamp": "2026-06-28T05:56:56.519204+00:00"}
